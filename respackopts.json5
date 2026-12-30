@@ -1,0 +1,26 @@
+{
+  id: "guiretextures",
+  version: 12,
+  capabilities: ["FileFilter", "DirFilter"],
+  conf: {
+    dark_mode: false,
+    crosshair_style: [
+      "vanilla",
+      "vanilla_small",
+      "heart",
+      "tactical",
+      "tactical_ultra",
+      "x",
+      "asterisk",
+      "circle",
+      "circle_big",
+      "pointer",
+      "hand",
+      "dot",
+      "launcher",
+      "none"
+    ],
+//    rainbow_xp: false,
+    use_custom_font: false
+  }
+}
